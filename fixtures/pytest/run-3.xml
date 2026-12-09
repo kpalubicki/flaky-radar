@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites name="pytest tests">
+  <testsuite name="pytest" errors="0" failures="3" skipped="1" tests="6" time="3.072" timestamp="2026-12-03T10:03:05" hostname="ci-runner">
+    <testcase classname="tests.test_login" name="test_valid_login" time="0.512" />
+    <testcase classname="tests.test_login" name="test_invalid_password" time="0.430">
+      <failure message="AssertionError: expected status 401, got 500">tests/test_login.py:18: AssertionError</failure>
+    </testcase>
+    <testcase classname="tests.test_upload" name="test_large_file_upload" time="2.031">
+      <failure message="TimeoutError: upload did not finish within 2.0s">tests/test_upload.py:34: TimeoutError</failure>
+    </testcase>
+    <testcase classname="tests.test_export" name="test_export_csv" time="0.087">
+      <failure message="AssertionError: assert 'a;b' == 'a,b'">tests/test_export.py:21: AssertionError</failure>
+    </testcase>
+    <testcase classname="tests.test_search" name="test_search_pagination" time="0.000">
+      <skipped type="pytest.skip" message="disabled until #42 is fixed">tests/test_search.py:9: disabled until #42 is fixed</skipped>
+    </testcase>
+    <testcase classname="tests.test_api" name="test_health" time="0.012" />
+  </testsuite>
+</testsuites>
