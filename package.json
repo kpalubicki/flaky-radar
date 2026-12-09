@@ -1,0 +1,45 @@
+{
+  "name": "flaky-radar",
+  "version": "0.0.1",
+  "description": "Find flaky and slow tests in JUnit XML reports from many CI runs",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "flaky-radar": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "flaky",
+    "tests",
+    "junit",
+    "ci",
+    "pytest",
+    "mocha",
+    "jest"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "start": "tsx src/cli.ts",
+    "test": "mocha",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/chai": "^5.2.3",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^26.6.11",
+    "chai": "^6.3.0",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
+    "mocha": "^12.0.3",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.75.0"
+  }
+}
